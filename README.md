@@ -6,6 +6,10 @@ highlighted in the world.
 
 [guide]: https://oldschool.runescape.wiki/w/Guide:B0aty_HCIM_Guide_V3
 
+> **Vibe-coded fix in this fork.** OpenAI Codex added the missing
+> `B0atyGuidePluginTest` launcher used by `gradlew run` and the standalone
+> JAR. It loads the guide plugin before starting RuneLite.
+
 ![The step list](docs/panel.png)
 
 *Every bank and step, with the setup image for the bank you are on.*
